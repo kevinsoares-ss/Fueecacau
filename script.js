@@ -1,3 +1,32 @@
+const pageLoader = document.querySelector("[data-page-loader]");
+
+if (pageLoader) {
+  const loaderStartedAt = performance.now();
+  const minimumLoaderTime = 800;
+  let exitScheduled = false;
+
+  pageLoader.hidden = false;
+  document.body.classList.add("is-loading");
+
+  const dismissPageLoader = () => {
+    if (exitScheduled) return;
+    exitScheduled = true;
+
+    const remainingTime = Math.max(0, minimumLoaderTime - (performance.now() - loaderStartedAt));
+    window.setTimeout(() => {
+      pageLoader.classList.add("is-leaving");
+      document.body.classList.remove("is-loading");
+
+      const removePageLoader = () => pageLoader.remove();
+      pageLoader.addEventListener("transitionend", removePageLoader, { once: true });
+      window.setTimeout(removePageLoader, 650);
+    }, remainingTime);
+  };
+
+  window.addEventListener("load", dismissPageLoader, { once: true });
+  window.setTimeout(dismissPageLoader, 2100);
+}
+
 const scene = document.querySelector("[data-scene]");
 const assemblyPieces = [...document.querySelectorAll("[data-assembly-piece]")];
 const hero = document.querySelector(".hero");
