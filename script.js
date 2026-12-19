@@ -136,6 +136,7 @@ if (productDialog instanceof HTMLDialogElement) {
   const dialogKind = productDialog.querySelector(".product-dialog-kind");
   const dialogTitle = productDialog.querySelector("#product-dialog-title");
   const dialogDescription = productDialog.querySelector(".product-dialog-description");
+  const dialogHint = productDialog.querySelector(".product-dialog-hint");
   const dialogCount = productDialog.querySelector(".product-dialog-count");
   const previousImage = productDialog.querySelector(".product-dialog-previous");
   const nextImage = productDialog.querySelector(".product-dialog-next");
@@ -153,6 +154,10 @@ if (productDialog instanceof HTMLDialogElement) {
     if (productVisual) productVisual.dataset.single = String(activeProductImages.length < 2);
   }
 
+  dialogImage?.addEventListener("click", () => {
+    if (activeProductImages.length > 1) showProductImage(currentProductImage + 1);
+  });
+
   galleryItems.forEach((item) => {
     item.addEventListener("click", () => {
       const image = item.querySelector("img");
@@ -162,6 +167,7 @@ if (productDialog instanceof HTMLDialogElement) {
       dialogKind.textContent = item.dataset.productKind || "";
       dialogTitle.textContent = item.dataset.productTitle || "";
       dialogDescription.textContent = item.dataset.productDescription || "";
+      if (dialogHint) dialogHint.hidden = activeProductImages.length < 2;
       showProductImage(0);
       productDialog.showModal();
     });

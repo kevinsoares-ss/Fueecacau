@@ -867,6 +867,10 @@ button:focus-visible {
   user-select: none;
 }
 
+.product-dialog-visual[data-single="false"] .product-dialog-image {
+  cursor: pointer;
+}
+
 .product-dialog-previous,
 .product-dialog-next {
   position: absolute;
@@ -944,6 +948,13 @@ button:focus-visible {
   color: #66544a;
   font-size: 0.84rem;
   line-height: 1.7;
+}
+
+.product-dialog-hint {
+  margin: -0.9rem 0 1.4rem;
+  color: #806858;
+  font-size: 0.68rem;
+  line-height: 1.5;
 }
 
 .product-dialog-close {
@@ -1553,6 +1564,13 @@ button:focus-visible {
   .product-dialog-image {
     min-height: 0;
     max-height: 100%;
+  }
+
+  .product-dialog-previous,
+  .product-dialog-next {
+    width: 3.25rem;
+    height: 3.25rem;
+    font-size: 1.85rem;
   }
 
   .product-dialog-copy {
