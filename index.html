@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR" data-type="place" data-radius="soft" data-buttons="pill" data-motion="parallax">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="place" />
+    <meta name="site-kind" content="other" />
+    <meta name="page-kind" content="place" />
+    <meta
+      name="description"
+      content="Bolos e docinhos artesanais da Fuê & Cacau. Um bolo de chocolate, uma mesa cheia e mais um pedaço para dividir."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Fuê &amp; Cacau — Bolo de chocolate, feito pra dividir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    
+    <header class="site-header">
+      <nav class="desktop-nav desktop-nav-left" aria-label="Navegação principal à esquerda">
+        <a href="#inicio">Início</a>
+        <a href="#historia">A confeitaria</a>
+      </nav>
+      <a class="brand" href="#inicio" aria-label="Fuê & Cacau — início">
+        <img src="fue-cacau-logo.png" alt="" width="112" height="112" />
+      </a>
+      <nav class="desktop-nav desktop-nav-right" aria-label="Navegação principal à direita">
+        <a href="#sabores">Sabores</a>
+        <a class="nav-order" href="#encomendas">Encomendas <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Abrir menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#historia">A confeitaria</a>
+        <a href="#sabores">Sabores</a>
+        <a class="nav-order" href="#encomendas">Encomendas <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img
+          class="hero-cake hero-cake--chocolate"
+          src="bolo1.png"
+          alt="Bolo vulcão de chocolate com cobertura brilhante"
+          data-parallax="0.36"
+          fetchpriority="high"
+        />
+        <img
+          class="hero-cake hero-cake--celebration"
+          src="bolo2-cutout.png"
+          alt="Bolo de aniversário branco decorado com glacê vermelho e cerejas"
+          data-parallax="0.72"
+        />
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Fuê &amp; Cacau · confeitaria artesanal</p>
+          <h1 id="hero-title">Bolo de chocolate,<br /><em>feito pra dividir.</em></h1>
+          <p class="hero-intro">
+            Cobertura brilhante, massa macia e aquele primeiro corte que faz todo mundo chegar mais perto.
+          </p>
+          <a class="button button-dark" href="#sabores">
+            Conheça os sabores <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="hero-bottom">
+          <span>Feito para os bons encontros</span>
+          <a href="#historia" aria-label="Role para conhecer a história">
+            <span>Role para sentir</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+          </a>
+          <span>01 — 04</span>
+        </div>
+      </section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span>Bolo de Chocolate</span>
+      <span class="dot">✦</span>
+      <span class="alt">Confeitaria Artesanal</span>
+      <span class="dot">✦</span>
+      <span>Feito pra Dividir</span>
+      <span class="dot">✦</span>
+      <span class="alt">Cobertura Brilhante</span>
+      <span class="dot">✦</span>
+    </div>
+    <!-- Cópia exata para o loop ser contínuo -->
+    <div class="marquee-content" aria-hidden="true">
+      <span>Bolo de Chocolate</span>
+      <span class="dot">✦</span>
+      <span class="alt">Confeitaria Artesanal</span>
+      <span class="dot">✦</span>
+      <span>Feito pra Dividir</span>
+      <span class="dot">✦</span>
+      <span class="alt">Cobertura Brilhante</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+</div>
+
+
+      <section class="story" id="historia" data-scene data-moment="photo-chapters" data-stage="0" aria-labelledby="story-title">
+        <div class="story-sticky">
+          <div class="story-heading">
+            <p class="eyebrow eyebrow-light"><span></span> Um doce de cada vez</p>
+            <h2 id="story-title">O cuidado<br />está nas <em>camadas.</em></h2>
+            <div class="story-copy" aria-live="polite">
+              <p data-scene-copy="0">
+                <span class="step-number">01</span>
+                Massa macia. O começo bom de qualquer história.
+              </p>
+              <p data-scene-copy="1">
+                <span class="step-number">02</span>
+                Chocolate que escorre sem pedir licença.
+              </p>
+              <p data-scene-copy="2">
+                <span class="step-number">03</span>
+                E um último pedaço que sempre encontra companhia.
+              </p>
+            </div>
+          </div>
+          <div class="scene-wrap">
+            <div
+              class="cake-model"
+              role="img"
+              aria-label="Bolo de chocolate em camadas com cobertura sobre um prato"
+            >
+              <div class="cake-assembly">
+                <div class="cake-shadow" aria-hidden="true"></div>
+                <img
+                  class="cake-piece cake-plate"
+                  src="montagembolo/Prato%20Cer%C3%A2mico%20R%C3%BAstico%20Sobre%20Transpar%C3%AAncia.png"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  data-assembly-piece
+                  data-start-offset="0"
+                />
+                <img
+                  class="cake-piece cake-layer cake-layer--base"
+                  src="montagembolo/Camada%20de%20bolo%20de%20chocolate%20solit%C3%A1ria.png"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  data-assembly-piece
+                  data-start-offset="130"
+                  data-sequence="1"
+                />
+                <img
+                  class="cake-piece cake-topping cake-topping--middle"
+                  src="montagembolo/Espiral%20Cremosa%20de%20Chocolate%20Glossy.png"
+                  aria-hidden="true"
+                  data-assembly-piece
+                  data-start-offset="-85"
+                  data-sequence="2"
+                />
+                <img
+                  class="cake-piece cake-final-layer"
+                  src="primeiracamada.png"
+                  alt="Bolo decorado com cobertura brilhante, framboesas e hortela"
+                  aria-hidden="true"
+                  loading="lazy"
+                  data-assembly-piece
+                  data-start-offset="-145"
+                  data-sequence="3"
+                />
+              </div>
+            </div>
+          </div>
+          <span class="story-index" aria-hidden="true">feito à mão<br />em cada camada</span>
+        </div>
+      </section>
+
+      <section class="flavours" id="sabores" aria-labelledby="flavours-title">
+        <div class="section-topline">
+          <p class="eyebrow"><span></span> O que vai pra mesa</p>
+          <span class="section-count">03 / 04</span>
+        </div>
+        <div class="flavours-heading">
+          <h2 id="flavours-title">Nosso<br /><em>cardápio.</em></h2>
+          <p>Bolos, docinhos e brownies feitos à mão para deixar cada encontro mais gostoso.</p>
+        </div>
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow"><span></span> Feitos para dar água na boca</p>
+            <h3>Um gostinho<br />do que fazemos.</h3>
+          </div>
+          <p>Toque em uma foto para ver de pertinho. Qual vai para a sua mesa?</p>
+        </div>
+        <div class="gallery-filters" role="group" aria-label="Filtrar produtos">
+          <button type="button" class="is-active" data-gallery-filter="all" aria-pressed="true">Tudo</button>
+          <button type="button" data-gallery-filter="bolos" aria-pressed="false">Bolos</button>
+          <button type="button" data-gallery-filter="docinhos" aria-pressed="false">Docinhos</button>
+          <button type="button" data-gallery-filter="brownies" aria-pressed="false">Brownies</button>
+        </div>
+        <p class="gallery-count" aria-live="polite">10 delícias para escolher</p>
+        <div class="product-gallery" aria-label="Fotos dos bolos, docinhos e brownies">
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Bolo caseiro simples" data-product-kind="Bolos caseiros" data-product-description="Massa fofinha, feita com carinho para acompanhar o café e os bons encontros." aria-label="Ver Bolo caseiro simples">
+            <img src="bolos/bolosimples.jpg" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Caseirinhos</span><strong>Bolo simples</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Bolo com cobertura" data-product-kind="Bolos caseiros" data-product-description="Um bolo caseiro macio finalizado com uma generosa camada de cobertura." aria-label="Ver Bolo com cobertura">
+            <img src="bolos/bolocovertura.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Caseirinhos</span><strong>Com cobertura</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Bolo vulcão" data-product-kind="Bolos caseiros" data-product-description="Massa macia e cobertura farta para quem acredita que chocolate nunca é demais." aria-label="Ver Bolo vulcão">
+            <img src="bolos/bolovulcao.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Caseirinhos</span><strong>Bolo vulcão</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Naked cake" data-product-kind="Bolos para comemorar" data-product-description="Camadas, recheio e acabamento delicado. Consulte os tamanhos e sabores disponíveis." data-product-images="bolos/naked%20cake.png|bolos/naked%20cake%20(2).png|bolos/naked%20cake3.png" aria-label="Ver Naked cake, 3 fotos">
+            <img src="bolos/naked%20cake.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Para comemorar</span><strong>Naked cake</strong></span>
+            <span class="gallery-card-variants">3 fotos <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Bolo de chantininho" data-product-kind="Bolos decorados" data-product-description="Decoração em chantininho feita à mão. Consulte tamanhos, cores e detalhes." data-product-images="bolos/Chantininho.png|bolos/chantininho2.png|bolos/chantininho3.png" aria-label="Ver Bolo de chantininho, 3 fotos">
+            <img src="bolos/Chantininho.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Bolos decorados</span><strong>Chantininho</strong></span>
+            <span class="gallery-card-variants">3 fotos <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Bolo personalizado" data-product-kind="Bolos para comemorar" data-product-description="Conte sua ideia e vamos conversar sobre um bolo especial para a sua ocasião." data-product-images="bolos/personalizado.png|bolos/personalizado2.png" aria-label="Ver Bolo personalizado, 2 fotos">
+            <img src="bolos/personalizado.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Do seu jeito</span><strong>Personalizado</strong></span>
+            <span class="gallery-card-variants">2 fotos <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="bolos" data-product-title="Kit festa" data-product-kind="Kits para comemorar" data-product-description="Bolo e delícias para montar uma comemoração gostosa. Consulte as opções de kit." data-product-images="bolos/kitfesta.png|bolos/kitfesta%20(2).png" aria-label="Ver Kit festa, 2 fotos">
+            <img src="bolos/kitfesta.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Para a festa</span><strong>Kit festa</strong></span>
+            <span class="gallery-card-variants">2 fotos <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="docinhos" data-product-title="Docinhos tradicionais" data-product-kind="Docinhos" data-product-description="Brigadeiro, beijinho, ninho e outros clássicos feitos para adoçar a comemoração." aria-label="Ver Docinhos tradicionais">
+            <img src="bolos/tradicionais.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Docinhos</span><strong>Tradicionais</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="docinhos" data-product-title="Docinhos especiais" data-product-kind="Docinhos" data-product-description="Sabores especiais para compor a mesa: consulte as opções disponíveis para sua encomenda." aria-label="Ver Docinhos especiais">
+            <img src="bolos/especiais.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Docinhos</span><strong>Especiais</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-gallery-item="brownies" data-product-title="Mini brownies" data-product-kind="Brownies" data-product-description="Brownies em tamanho mini para completar a mesa ou presentear. Consulte opções com e sem recheio." aria-label="Ver Mini brownies">
+            <img src="bolos/minibrownie.png" alt="" loading="lazy" />
+            <span class="gallery-card-copy"><span>Brownies</span><strong>Mini brownies</strong></span>
+            <span class="gallery-card-icon" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <dialog class="product-dialog" aria-labelledby="product-dialog-title">
+          <button class="product-dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+          <div class="product-dialog-visual">
+            <img class="product-dialog-image" src="" alt="" />
+            <button class="product-dialog-previous" type="button" aria-label="Ver foto anterior">‹</button>
+            <button class="product-dialog-next" type="button" aria-label="Ver próxima foto">›</button>
+            <span class="product-dialog-count" aria-live="polite"></span>
+          </div>
+          <div class="product-dialog-copy">
+            <p class="eyebrow"><span></span><strong class="product-dialog-kind"></strong></p>
+            <h3 id="product-dialog-title"></h3>
+            <p class="product-dialog-description"></p>
+            <a class="button button-dark" href="#encomendas">Tenho interesse <span aria-hidden="true">↗</span></a>
+          </div>
+        </dialog>
+        <nav class="catalog-switch" aria-label="Seções do cardápio">
+          <a href="#catalogo-bolos">Bolos <span aria-hidden="true">↓</span></a>
+          <a href="#catalogo-doces">Doces e brownies <span aria-hidden="true">↓</span></a>
+        </nav>
+        <div class="catalog-groups">
+          <article class="catalog-panel" id="catalogo-bolos" aria-labelledby="cakes-title">
+            <div class="catalog-panel-heading">
+              <p class="eyebrow"><span></span> Para dividir</p>
+              <h3 id="cakes-title">Bolos</h3>
+            </div>
+            <section class="catalog-category" aria-labelledby="caseirinhos-title">
+              <h4 id="caseirinhos-title">Caseirinhos</h4>
+              <ul class="catalog-price-list">
+                <li><span>Simples</span><strong>R$ 35,00</strong></li>
+                <li><span>Milho com requeijão</span><strong>R$ 38,00</strong></li>
+                <li><span>Com cobertura</span><strong>R$ 45,00</strong></li>
+                <li><span>Vulcão</span><strong>R$ 65,00</strong></li>
+              </ul>
+            </section>
+            <section class="catalog-category" aria-labelledby="naked-title">
+              <h4 id="naked-title">Naked cake</h4>
+              <ul class="catalog-price-list">
+                <li><span>16 cm · 15 a 18 fatias</span><strong>R$ 155,00</strong></li>
+                <li><span>20 cm · 25 a 30 fatias</span><strong>R$ 185,00</strong></li>
+                <li><span>25 cm · 40 a 45 fatias</span><strong>R$ 235,00</strong></li>
+              </ul>
+              <p class="catalog-detail">
+                Até 2 recheios: brigadeiro 50%, brigadeiro branco, ninho, beijinho, coco queimado ou café.
+                Maracujá e paçoca +R$ 5,00; doce de leite +R$ 8,00.
+              </p>
+              <p class="catalog-detail">
+                Massas: branca, chocolate (+R$ 5,00), mista ou red velvet (+R$ 2,50), churros ou cenoura (+R$ 6,00).
+              </p>
+              <p class="catalog-detail">
+                Adicionais: morangos frescos 250 g R$ 15,00; Nutella 100 g R$ 12,00; geleia de morango 150 g R$ 18,00.
+              </p>
+              <p class="catalog-detail">
+                Finalização: morangos frescos 250 g R$ 15,00 ou 10 docinhos (brigadeiro ou ninho) R$ 18,00.
+              </p>
+            </section>
+            <section class="catalog-category" aria-labelledby="chantininho-title">
+              <h4 id="chantininho-title">Chantininho</h4>
+              <p class="catalog-detail">Opções a partir de <strong>R$ 170,00</strong>, <strong>R$ 245,00</strong> e <strong>R$ 295,00</strong>, conforme o tamanho.</p>
+            </section>
+            <section class="catalog-category" aria-labelledby="andar-title">
+              <h4 id="andar-title">Bolos de andar</h4>
+              <p class="catalog-detail">Opções a partir de <strong>R$ 445,00</strong>, <strong>R$ 495,00</strong> e <strong>R$ 615,00</strong>.</p>
+            </section>
+            <section class="catalog-category" aria-labelledby="kits-title">
+              <h4 id="kits-title">Kits festa</h4>
+              <p class="catalog-detail">De <strong>R$ 190,00</strong> a <strong>R$ 398,00</strong>, conforme o kit escolhido.</p>
+            </section>
+          </article>
+          <article class="catalog-panel" id="catalogo-doces" aria-labelledby="sweets-title">
+            <div class="catalog-panel-heading">
+              <p class="eyebrow"><span></span> Um doce de cada vez</p>
+              <h3 id="sweets-title">Doces</h3>
+            </div>
+            <section class="catalog-category" aria-labelledby="traditional-title">
+              <h4 id="traditional-title">Tradicionais</h4>
+              <p class="catalog-detail">
+                Brigadeiro tradicional e branco, chocolate com confete, leite ninho, beijinho, prestígio,
+                brigadeiro de paçoca e casadinho.
+              </p>
+              <ul class="catalog-price-list">
+                <li><span>15 g · cento / meio cento</span><strong>R$ 150,00 / R$ 75,00</strong></li>
+                <li><span>20 g · cento / meio cento</span><strong>R$ 170,00 / R$ 85,00</strong></li>
+              </ul>
+            </section>
+            <section class="catalog-category" aria-labelledby="special-title">
+              <h4 id="special-title">Especiais</h4>
+              <p class="catalog-detail">Sabores como KitKat, coco queimado, maracujá, churros, Oreo e café.</p>
+              <ul class="catalog-price-list">
+                <li><span>15 g · cento / meio cento</span><strong>R$ 188,00 / R$ 94,00</strong></li>
+                <li><span>20 g · cento / meio cento</span><strong>R$ 200,00 / R$ 100,00</strong></li>
+              </ul>
+            </section>
+            <section class="catalog-category" aria-labelledby="personalizados-title">
+              <h4 id="personalizados-title">Personalizados</h4>
+              <p class="catalog-detail">Sabor ninho · 15 g</p>
+              <ul class="catalog-price-list">
+                <li><span>Cento</span><strong>R$ 200,00</strong></li>
+              </ul>
+            </section>
+            <section class="catalog-category" aria-labelledby="brownies-title">
+              <h4 id="brownies-title">Mini brownies</h4>
+              <ul class="catalog-price-list">
+                <li><span>50 unidades</span><strong>R$ 120,00</strong></li>
+                <li><span>Brownie com fita · 35 sem recheio</span><strong>R$ 150,00</strong></li>
+                <li><span>Brownie com fita · 35 com recheio</span><strong>R$ 180,00</strong></li>
+              </ul>
+            </section>
+          </article>
+        </div>
+        <p class="catalog-footnote">Consulte disponibilidade, sabores e detalhes do seu pedido com a gente.</p>
+      </section>
+
+
+      <section class="contact" id="encomendas" aria-labelledby="contact-title">
+        <div class="contact-topline">
+          <p class="eyebrow eyebrow-light"><span></span> Para a próxima mesa</p>
+          <span class="section-count">04 / 04</span>
+        </div>
+        <div class="contact-content">
+          <p class="contact-kicker">Tem uma ocasião em mente?</p>
+          <h2 id="contact-title">A gente leva<br />o <em>doce.</em></h2>
+          <p class="contact-copy">Conta pra gente o que você está imaginando. O resto começa com um café e uma fatia.</p>
+          <a
+            class="button button-light"
+            href="mailto:oi@fuecacau.example?subject=Uma%20encomenda%20para%20conversar"
+          >
+            Conversar sobre uma encomenda <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="contact-mark" aria-hidden="true">
+          <img src="fue-cacau-logo.png" alt="" width="168" height="168" loading="lazy" />
+        </div>
+        <footer class="site-footer">
+          <a href="#inicio">Fuê &amp; Cacau</a>
+          <span>Um pedaço bom pede companhia.</span>
+          <a href="#inicio">Voltar ao início ↑</a>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
