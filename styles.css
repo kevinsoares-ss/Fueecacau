@@ -681,6 +681,18 @@ button:focus-visible {
   line-height: 1.7;
 }
 
+@media (min-width: 901px) {
+  .gallery-heading {
+    align-items: center;
+    margin-top: 4rem;
+  }
+
+  .gallery-heading h3 {
+    font-size: clamp(2.1rem, 3.8vw, 3.4rem);
+  }
+
+}
+
 .gallery-filters {
   display: flex;
   flex-wrap: wrap;
@@ -1110,6 +1122,31 @@ button:focus-visible {
   color: rgba(245, 240, 229, 0.75);
   font-size: 0.9rem;
   line-height: 1.65;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem 1.5rem;
+}
+
+.contact-instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--cream);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 180ms ease;
+}
+
+.contact-instagram:hover {
+  color: var(--olive);
 }
 
 .button-light {
@@ -1574,6 +1611,11 @@ button:focus-visible {
   .contact-copy {
     max-width: 19rem;
     font-size: 0.82rem;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    gap: 1rem;
   }
 
   .contact-mark {
